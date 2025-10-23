@@ -1,0 +1,5 @@
+{
+  "name": "Forex AI Analyst",
+  "description": "An AI-powered forex analysis tool providing data-driven insights. It offers automated technical analysis, fundamental news summaries, market sentiment gauges, and risk management calculators to help traders make more informed decisions.",
+  "requestFramePermissions": []
+}
